@@ -1,2 +1,2 @@
 Sequence Diagram of the Referee Stats Page.
-(https://user-images.githubusercontent.com/87073167/203549250-a14c2762-02d8-4f70-beac-e001f55b2b10.png)
+https://user-images.githubusercontent.com/87073167/203549250-a14c2762-02d8-4f70-beac-e001f55b2b10.png
