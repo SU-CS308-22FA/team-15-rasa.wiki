@@ -1,2 +1,2 @@
-![seq1 drawio](https://user-images.githubusercontent.com/102763789/203766443-0dcc4e2e-f003-49b9-94e9-2343cbdc38ac.png)
-![seq2 drawio](https://user-images.githubusercontent.com/102763789/203766470-093211fa-7d3b-408e-a2ba-173b64851ac1.png)
+<img width="519" alt="Screenshot 2022-11-24 at 13 53 52" src="https://user-images.githubusercontent.com/102763789/203766701-51a56d28-fe1e-47fb-8fe4-a47e297c2e33.png">
+<img width="318" alt="Screenshot 2022-11-24 at 13 54 39" src="https://user-images.githubusercontent.com/102763789/203766835-b1fcb6bb-9af4-4d44-a551-5fa6eb56e6d9.png">
